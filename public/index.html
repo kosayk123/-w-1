@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleks — Full Stack Разработчик</title>
+    <meta name="description" content="Персональный сайт разработчика полного цикла">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span>Aleks</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content">
+                <div class="avatar-container">
+                    <img id="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face" alt="Avatar" class="avatar">
+                </div>
+                <h1>Привет, я <span class="highlight">Aleks</span></h1>
+                <p class="hero-subtitle">Full Stack Разработчик</p>
+                <p class="hero-description">Создаю современные веб-приложения с чистым кодом и удобным интерфейсом</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Смотреть проекты</a>
+                    <a href="#contact" class="btn btn-secondary">Связаться</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/aleks" target="_blank" rel="noopener" class="social-link" title="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-6.24 0-1.38.48-2.52 1.26-3.42-.255-.315-.54-1.005.12-2.07 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.065.375 1.755.12 2.07.78.9 1.26 2.04 1.26 3.42 0 4.92-2.79 5.94-5.475 6.24.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                    </a>
+                    <a href="mailto:aleks@example.com" class="social-link" title="Email">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    </a>
+                    <a href="https://t.me/aleks" target="_blank" rel="noopener" class="social-link" title="Telegram">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.16.16-.295.295-.605.295l.213-3.054 5.56-5.022c.242-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.538-.196 1.006.128.832.941z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>👤 Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Я <strong>Full Stack разработчик</strong> с опытом создания масштабируемых веб-приложений. 
+                        Специализируюсь на JavaScript/TypeScript экосистеме, но также работаю с Python и другими технологиями.
+                    </p>
+                    <p>
+                        В работе ценю <strong>чистый код</strong>, <strong>производительность</strong> и <strong>удобство для пользователя</strong>. 
+                        Постоянно изучаю новые технологии и лучшие практики разработки.
+                    </p>
+                    <p>
+                        Когда не пишу код, люблю читать техническую литературу, участвовать в open-source проектах 
+                        и делиться знаниями с сообществом.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span class="stat-number" id="years-exp">5+</span>
+                        <span class="stat-label">Лет опыта</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" id="projects-count">20+</span>
+                        <span class="stat-label">Проектов</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" id="repos-count">50+</span>
+                        <span class="stat-label">Репозиториев</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>🛠 Навыки</h2>
+            <div class="skills-grid" id="skills-container">
+                <div class="skill-card loading">
+                    <div class="spinner"></div>
+                    <p>Загрузка навыков...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>🚀 Проекты</h2>
+            <div class="projects-header">
+                <p>Мои последние проекты и репозитории</p>
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-source="local">Локальные</button>
+                    <button class="filter-btn" data-source="github">GitHub</button>
+                </div>
+            </div>
+            <div class="projects-grid" id="projects-container">
+                <div class="project-card loading">
+                    <div class="spinner"></div>
+                    <p>Загрузка проектов...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>📬 Контакты</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Свяжитесь со мной</h3>
+                    <p>Открыт для предложений и интересных проектов</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <a href="mailto:aleks@example.com">aleks@example.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span id="location">Москва, Россия</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💼</span>
+                            <span>Открыт к предложениям</span>
+                        </div>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Имя</label>
+                        <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" placeholder="Расскажите о вашем проекте..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-submit">
+                        <span>Отправить сообщение</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+                <div id="form-message" class="form-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Aleks. Все права защищены.</p>
+            <p class="footer-note">Создано с ❤️ и Node.js</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
